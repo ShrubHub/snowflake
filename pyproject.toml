@@ -1,0 +1,23 @@
+[project]
+name = "snowflake"
+version = "0.0.1"
+description = "a tool for identifying and managing duplicate data files"
+authors = [
+    {name = "Rachel Wegener",email = "rachel.e.wegener@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel (>=7.3.0,<8.0.0)"
+]
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.1.1,<10.0.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
