@@ -12,8 +12,8 @@ A comparison of two folders. Confirm that existing files are unique and that all
 
 ## Levels of comparison
 
-* # of files
-* # of bytes
+* Num files
+* Num bytes
 * filelist
 * checksums
 * modification times
